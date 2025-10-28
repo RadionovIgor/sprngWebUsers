@@ -1,0 +1,16 @@
+###
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+"name":"ivan",
+"email":"ivan@mail.com",
+"birth":"1995-08-26"
+}
+
+###
+DELETE http://localhost:8080/api/users/1 //удалили с индексом 1
+
+###
+//PUT http://localhost:8080/api/users/2?email=newMary@mail.com // обновляем с индексом 2 после "?" написали чему равен новый емеил
+PUT http://localhost:8080/api/users/2?email=newMary@mail.com&name=Mary2 //  с помощью "&"(и) , установили новое имя
